@@ -1,10 +1,9 @@
-# untitled30
-
 A new Flutter project.
 
 ## Getting Started
 
 This project is a starting point for a Flutter application.
+I just did it through raw coding to observe whether i can code myself or not 
 
 A few resources to get you started if this is your first Flutter project:
 
