@@ -1,0 +1,108 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Mobile",
+      "desc": "Flagship smartphone",
+      "detail": "A powerful smartphone designed for communication, photography, gaming, and daily productivity.",
+      "price": 999,
+      "image": "assets/mobile.png"
+    },
+    {
+      "id": 2,
+      "name": "Laptop",
+      "desc": "Gaming laptop",
+      "detail": "High-performance laptop suitable for gaming, programming, and heavy tasks like video editing.",
+      "price": 1500,
+      "image": "assets/laptop.png"
+    },
+    {
+      "id": 3,
+      "name": "Smart Watch",
+      "desc": "Smart digital watch",
+      "detail": "Tracks fitness activities, heart rate, steps, and displays smartphone notifications.",
+      "price": 199,
+      "image": "assets/watch.png"
+    },
+    {
+      "id": 4,
+      "name": "Keyboard",
+      "desc": "Gaming keyboard",
+      "detail": "Responsive mechanical keyboard designed for gamers and fast typists.",
+      "price": 120,
+      "image": "assets/Keyboard.png"
+    },
+    {
+      "id": 5,
+      "name": "Stylish Keyboard",
+      "desc": "RGB stylish keyboard",
+      "detail": "RGB backlit keyboard with customizable lighting effects and smooth typing experience.",
+      "price": 180,
+      "image": "assets/Stylish_keyboard.png"
+    },
+    {
+      "id": 6,
+      "name": "Smart VR",
+      "desc": "Virtual reality headset",
+      "detail": "Immersive VR headset that allows you to experience virtual worlds and interactive games.",
+      "price": 350,
+      "image": "assets/Smart_VR.png"
+    },
+    {
+      "id": 7,
+      "name": "Digital Flash",
+      "desc": "High power flash light",
+      "detail": "Portable high-power flashlight ideal for outdoor activities and emergency situations.",
+      "price": 60,
+      "image": "assets/Digital_Flash.png"
+    },
+    {
+      "id": 8,
+      "name": "Speedometer",
+      "desc": "Vehicle speed meter",
+      "detail": "Digital speed meter designed for bicycles or vehicles to track speed and distance.",
+      "price": 140,
+      "image": "assets/Speedometer.png"
+    },
+    {
+      "id": 9,
+      "name": "Globe",
+      "desc": "Decorative world globe",
+      "detail": "Educational world globe perfect for learning geography and decorating study rooms.",
+      "price": 90,
+      "image": "assets/Globe.png"
+    },
+    {
+      "id": 10,
+      "name": "Hand Watch",
+      "desc": "Classic analog watch",
+      "detail": "Elegant analog watch suitable for formal and casual occasions.",
+      "price": 170,
+      "image": "assets/Handwatch.png"
+    },
+    {
+      "id": 11,
+      "name": "Mini Robot",
+      "desc": "Toy mini robot",
+      "detail": "Interactive toy robot designed for kids with lights and simple movements.",
+      "price": 220,
+      "image": "assets/Minirobot.png"
+    },
+    {
+      "id": 12,
+      "name": "Humanoid Robot",
+      "desc": "AI humanoid robot",
+      "detail": "Advanced humanoid robot capable of interacting with humans and performing AI tasks.",
+      "price": 1200,
+      "image": "assets/Humanoid_Robot.png"
+    },
+    {
+      "id": 13,
+      "name": "Bot Robot",
+      "desc": "Smart assistant robot",
+      "detail": "AI assistant robot that can respond to commands and help with daily tasks.",
+      "price": 950,
+      "image": "assets/Bot_robot.png"
+    }
+  ]
+}
